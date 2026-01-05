@@ -2,5 +2,5 @@
 
 ---
 
-this is project turned by Maxs
+this is project by Maxs
 with Html, Css amd Js
